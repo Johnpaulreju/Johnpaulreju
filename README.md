@@ -101,8 +101,8 @@ Select a change to see the code. The small charts show daily public commits and 
 
 ### [November 2026](https://github.com/Johnpaulreju/Johnpaulreju/blob/main/build-notes/activity/2026-11.md)&ensp;<img src="https://raw.githubusercontent.com/Johnpaulreju/Johnpaulreju/main/build-notes/activity/2026-11.svg" width="106" height="21" alt="">
 
-- [Captioned walkthroughs of Portfolio OS and Plan0](https://github.com/Johnpaulreju/My_portfolio/commit/328fd1f7b6cb5112723123cb3cdbd4de6ca4b974) · My\_portfolio · Commit
-- [Wallpaper and taskbar settings for Portfolio OS](https://github.com/Johnpaulreju/My_portfolio/commit/044499f81b7c8b6ac66ff7a05eaec3c8e952c023) · My\_portfolio · Commit
+- [Add sanitized project session transcripts](https://github.com/Johnpaulreju/Tipstat-JP-Hackathon/commit/2d1ddb7060b541dddf8ed01dfbea0d7b21b9e518) · Tipstat-JP-Hackathon · Commit
+- [Complete Memora memory and action safeguards](https://github.com/Johnpaulreju/Tipstat-JP-Hackathon/commit/148f776de5e32c9a8446854b3ab49e8122ff9521) · Tipstat-JP-Hackathon · Commit
 
 ### [October 2026](https://github.com/Johnpaulreju/Johnpaulreju/blob/main/build-notes/activity/2026-10.md)&ensp;<img src="https://raw.githubusercontent.com/Johnpaulreju/Johnpaulreju/main/build-notes/activity/2026-10.svg" width="106" height="21" alt="">
 
