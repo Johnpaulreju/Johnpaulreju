@@ -99,20 +99,19 @@ My public GitHub contributions help him grow. The languages in the repositories 
 
 Select a change to see the code. The small charts show daily public commits and pull requests.
 
+### [December 2026](https://github.com/Johnpaulreju/Johnpaulreju/blob/main/build-notes/activity/2026-12.md)&ensp;<img src="https://raw.githubusercontent.com/Johnpaulreju/Johnpaulreju/main/build-notes/activity/2026-12.svg" width="106" height="21" alt="">
+
+No public authored commits or pull requests were found for this month.
+
 ### [November 2026](https://github.com/Johnpaulreju/Johnpaulreju/blob/main/build-notes/activity/2026-11.md)&ensp;<img src="https://raw.githubusercontent.com/Johnpaulreju/Johnpaulreju/main/build-notes/activity/2026-11.svg" width="106" height="21" alt="">
 
-- [Add sanitized project session transcripts](https://github.com/Johnpaulreju/Tipstat-JP-Hackathon/commit/2d1ddb7060b541dddf8ed01dfbea0d7b21b9e518) · Tipstat-JP-Hackathon · Commit
-- [Complete Memora memory and action safeguards](https://github.com/Johnpaulreju/Tipstat-JP-Hackathon/commit/148f776de5e32c9a8446854b3ab49e8122ff9521) · Tipstat-JP-Hackathon · Commit
+- [Captioned walkthroughs of Portfolio OS and Plan0](https://github.com/Johnpaulreju/My_portfolio/commit/328fd1f7b6cb5112723123cb3cdbd4de6ca4b974) · My\_portfolio · Commit
+- [Wallpaper and taskbar settings for Portfolio OS](https://github.com/Johnpaulreju/My_portfolio/commit/044499f81b7c8b6ac66ff7a05eaec3c8e952c023) · My\_portfolio · Commit
 
 ### [October 2026](https://github.com/Johnpaulreju/Johnpaulreju/blob/main/build-notes/activity/2026-10.md)&ensp;<img src="https://raw.githubusercontent.com/Johnpaulreju/Johnpaulreju/main/build-notes/activity/2026-10.svg" width="106" height="21" alt="">
 
 - [Easier invitations in Mafia Imposter](https://github.com/Johnpaulreju/mafia_imposter/commit/89b25bf5bd5008820556d3bccd9aa854f75cb844) · mafia\_imposter · Commit
 - [Better previews for shared shop links](https://github.com/Odyssey-Therapeia/fromthetrunk-website/pull/73) · fromthetrunk-website · PR #73
-
-### [September 2026](https://github.com/Johnpaulreju/Johnpaulreju/blob/main/build-notes/activity/2026-09.md)&ensp;<img src="https://raw.githubusercontent.com/Johnpaulreju/Johnpaulreju/main/build-notes/activity/2026-09.svg" width="106" height="21" alt="">
-
-- [A searchable Journal for the From The Trunk storefront](https://github.com/Odyssey-Therapeia/fromthetrunk-website/commit/e02e41adbb6440d3ff41c682c8a40ee39e8ffb74) · fromthetrunk-website · Commit
-- [A mobile home screen for Portfolio OS](https://github.com/Johnpaulreju/My_portfolio/commit/76219be190792aaaaa12a645b57b830cb32ff308) · My\_portfolio · Commit
 
 [Browse the monthly archive](https://github.com/Johnpaulreju/Johnpaulreju/tree/main/build-notes#what-i-built-each-month)
 

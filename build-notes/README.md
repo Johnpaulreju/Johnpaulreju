@@ -4,7 +4,7 @@ The monthly logs link to my public commits and pull requests. I also keep short 
 
 <!-- monthly-builds:start -->
 
-**2026** · [Nov](./activity/2026-11.md) · [Oct](./activity/2026-10.md) · [Sep](./activity/2026-09.md)
+**2026** · [Dec](./activity/2026-12.md) · [Nov](./activity/2026-11.md) · [Oct](./activity/2026-10.md) · [Sep](./activity/2026-09.md)
 
 <!-- monthly-builds:end -->
 
