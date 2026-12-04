@@ -101,7 +101,7 @@ Select a change to see the code. The small charts show daily public commits and 
 
 ### [December 2026](https://github.com/Johnpaulreju/Johnpaulreju/blob/main/build-notes/activity/2026-12.md)&ensp;<img src="https://raw.githubusercontent.com/Johnpaulreju/Johnpaulreju/main/build-notes/activity/2026-12.svg" width="106" height="21" alt="">
 
-No public authored commits or pull requests were found for this month.
+- [day 1 question one submit](https://github.com/Johnpaulreju/adventofcode2026/commit/9a561341af97d1764bdadd8cae6d829c0261b478) · adventofcode2026 · Commit
 
 ### [November 2026](https://github.com/Johnpaulreju/Johnpaulreju/blob/main/build-notes/activity/2026-11.md)&ensp;<img src="https://raw.githubusercontent.com/Johnpaulreju/Johnpaulreju/main/build-notes/activity/2026-11.svg" width="106" height="21" alt="">
 
