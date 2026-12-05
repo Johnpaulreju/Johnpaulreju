@@ -8,6 +8,6 @@
     @keyframes pass { 0% { stroke-dashoffset:10 } 75%,100% { stroke-dashoffset:-100 } }
     @media (prefers-reduced-motion:reduce) { .tracer { display:none; animation:none } }
   </style>
-  <defs><path id="days" pathLength="100" d="M2.0,21.0 L6.3,21.0 L10.5,5.0 L14.8,21.0"/></defs>
+  <defs><path id="days" pathLength="100" d="M2.0,21.0 L6.3,21.0 L10.5,5.0 L14.8,5.0 L19.1,21.0"/></defs>
   <use href="#days"/><use href="#days" class="tracer"/>
 </svg>
