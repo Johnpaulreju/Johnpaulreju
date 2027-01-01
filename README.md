@@ -99,6 +99,10 @@ My public GitHub contributions help him grow. The languages in the repositories 
 
 Select a change to see the code. The small charts show daily public commits and pull requests.
 
+### [January 2027](https://github.com/Johnpaulreju/Johnpaulreju/blob/main/build-notes/activity/2027-01.md)&ensp;<img src="https://raw.githubusercontent.com/Johnpaulreju/Johnpaulreju/main/build-notes/activity/2027-01.svg" width="106" height="21" alt="">
+
+No public authored commits or pull requests were found for this month.
+
 ### [December 2026](https://github.com/Johnpaulreju/Johnpaulreju/blob/main/build-notes/activity/2026-12.md)&ensp;<img src="https://raw.githubusercontent.com/Johnpaulreju/Johnpaulreju/main/build-notes/activity/2026-12.svg" width="106" height="21" alt="">
 
 - [Fix portfolio owner questions and retry transient Gemini errors](https://github.com/Johnpaulreju/My_portfolio/commit/ba829d428b2d213c14a9e4d6c2c19b96bb77af19) · My\_portfolio · Commit
@@ -108,11 +112,6 @@ Select a change to see the code. The small charts show daily public commits and 
 
 - [Captioned walkthroughs of Portfolio OS and Plan0](https://github.com/Johnpaulreju/My_portfolio/commit/328fd1f7b6cb5112723123cb3cdbd4de6ca4b974) · My\_portfolio · Commit
 - [Wallpaper and taskbar settings for Portfolio OS](https://github.com/Johnpaulreju/My_portfolio/commit/044499f81b7c8b6ac66ff7a05eaec3c8e952c023) · My\_portfolio · Commit
-
-### [October 2026](https://github.com/Johnpaulreju/Johnpaulreju/blob/main/build-notes/activity/2026-10.md)&ensp;<img src="https://raw.githubusercontent.com/Johnpaulreju/Johnpaulreju/main/build-notes/activity/2026-10.svg" width="106" height="21" alt="">
-
-- [Easier invitations in Mafia Imposter](https://github.com/Johnpaulreju/mafia_imposter/commit/89b25bf5bd5008820556d3bccd9aa854f75cb844) · mafia\_imposter · Commit
-- [Better previews for shared shop links](https://github.com/Odyssey-Therapeia/fromthetrunk-website/pull/73) · fromthetrunk-website · PR #73
 
 [Browse the monthly archive](https://github.com/Johnpaulreju/Johnpaulreju/tree/main/build-notes#what-i-built-each-month)
 
